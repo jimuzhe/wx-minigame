@@ -1,0 +1,15 @@
+{
+  "name": "wx-minigame",
+  "version": "1.0.0",
+  "description": "原 Phaser + Vite Web 原型已迁移为**微信小游戏原生 Canvas 工程**，保留全部游戏规则与玩法，UI 全部改为 Canvas 内自绘。",
+  "main": "game.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+.claude/
+project.private.config.json
+dist/
+*.log
